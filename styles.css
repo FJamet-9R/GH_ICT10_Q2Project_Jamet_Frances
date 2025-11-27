@@ -1,0 +1,83 @@
+body{
+    text-align: center;
+    background-color: rgb(255, 240, 240);
+    animation: fadeInAnimation ease 3s;
+	            animation-iteration-count: 1;
+	            animation-fill-mode: forwards;
+	    } 
+	    @keyframes fadeInAnimation{
+	            0% {
+	                opacity: 0;
+	            }
+
+	            100% {
+	                opacity: 1;
+                }
+            }
+
+
+
+#nuggetsba10ruby{
+    border: thin black solid;
+    background-color:white;
+    border-radius: 40px;
+    margin: auto;
+    width: 1000px;
+    padding: 10px;
+    color: white;
+}
+
+a:link{
+    color: #ffffff;
+}
+
+a:visited{
+    color: #ffffff;
+}
+
+a:hover{
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#navbar{
+    overflow: auto;
+    background-color: hsl(0, 76%, 45%);
+    border-radius: 20px;
+    text-align: center;
+    padding: 30px;
+    margin: 10px;
+    font-size: large;
+    color: #ffffff;
+    border: medium dashed rgb(69, 7, 7);
+}
+
+h1{
+    border: thin black solid;
+    background-color: #630505;
+    margin-top: 50px;
+    border-radius: 40px;
+    margin: auto;
+    padding: 10px;
+    color: rgb(250, 253, 255);
+    width: 80%;
+}
+
+#main{
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    border-radius: 67px;
+    padding: 30px;
+}
+
+#aa{
+    border: thin black solid;
+    background-color: #630505;
+    margin-top: 50px;
+    border-radius: 40px;
+    margin: auto;
+    padding: 10px;
+    color: rgb(250, 253, 255);
+ 
+}
